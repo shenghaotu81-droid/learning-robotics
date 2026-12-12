@@ -7,6 +7,8 @@
 | [Exchange Sim](projects/exchange-sim/README.md) | 校内赛一分钟视觉自动兑换的 CPU 闭环仿真，支持替换算法、调参和重复评测 | 原生桌面 / 无界面均可运行 |
 | [拾页 / Ferry](projects/ferry/README.md) | 网站采集、离线筛选、阅读和导出 | 可运行 |
 
+[机器人导航实验笔记](docs/ROBOTICS.md) 从一个岔路口出发，练习图搜索、ROS 2 时间戳与主动感知。另见[选题调研](docs/IDEAS.md)。
+
 从根目录启动仿真桌面，或导出一场一分钟的 CPU 仿真录像：
 
 ```bash
