@@ -1,0 +1,6 @@
+exclude:
+  - archive/
+  - MEMORY.md
+  - AGENTS.md
+  - docs/HANDOFF.md
+  - docs/PLAN_NOTES.md
