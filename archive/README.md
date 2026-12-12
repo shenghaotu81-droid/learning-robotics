@@ -19,3 +19,5 @@ make -C archive build
 ```
 
 也可以先进入 `archive/`，继续使用此前的 `python3 run.py` 和 `make` 命令。启动器将相对参数解析到对应项目。各项目的 `.local/` 包含本机数据和构建产物，不随 Git 分发。历史实验的来源记录保留运行时路径。
+
+归档内容保留原有的 [MIT 许可与版权声明](LICENSE)。

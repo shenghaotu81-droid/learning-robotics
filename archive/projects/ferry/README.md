@@ -140,4 +140,4 @@ python3 .local/dist/ferry.pyz demo
 
 退出码：`0` 命令成功（可能仍有 pending/filtered/skipped/blocked）；`1` 采集档案中有请求错误，或 verify 发现损坏；`2` 参数、配置或运行环境错误；`130` 用户中断。`search` 没结果返回 0。
 
-MIT License。
+[MIT License](../../LICENSE)。
