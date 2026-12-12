@@ -8,23 +8,23 @@
 
 ## 运行
 
-仓库根目录：
+在仓库根目录执行以下命令。
 
 ```bash
-python3 run.py exchange
+python3 archive/run.py exchange
 ```
 
 打开原生 Tk 窗口，点“开始”。左侧显示相机、机械臂/轨道俯视图、跟随曲线、实际入框和误投事件；右侧可修改完整 JSON 参数。支持暂停/继续、单步、重置、四种运动模式、1–8 倍目标播放速度（受 CPU 限制）和保存结果。比赛结束自动保存，暂停后也能手动保存中间状态。
 
-首次运行缺少依赖时，在 `projects/exchange-sim` 内建立 `.venv`，安装 `requirements.txt`，使用该环境的 Python。桌面还需要系统的 Tk 支持（Linux 包通常为 `python3-tk`）。本机验证环境已经具备这些依赖。无显示连接时使用：
+首次运行缺少依赖时，在 `archive/projects/exchange-sim` 内建立 `.venv`，安装 `requirements.txt`，使用该环境的 Python。桌面还需要系统的 Tk 支持（Linux 包通常为 `python3-tk`）。本机验证环境已经具备这些依赖。无显示连接时使用：
 
 ```bash
-python3 run.py exchange --headless --video
+python3 archive/run.py exchange --headless --video
 ```
 
-运行完整 60 秒模拟，输出目录为 `projects/exchange-sim/.local/runs/<时间戳>/`。`--video` 生成 15 fps、1360×900 的 MJPEG `demo.avi`；不加此选项可更快评测。播放视频可使用本机播放器。
+运行完整 60 秒模拟，输出目录为 `archive/projects/exchange-sim/.local/runs/<时间戳>/`。`--video` 生成 15 fps、1360×900 的 MJPEG `demo.avi`；不加此选项可更快评测。播放视频可使用本机播放器。
 
-下文命令均先 `cd projects/exchange-sim`。输出路径相对于该项目，必须位于项目内；已有结果不会被覆盖。
+下文命令均先 `cd archive/projects/exchange-sim`。输出路径相对于该项目，必须位于项目内；已有结果不会被覆盖。
 
 ## 接入你的真实视觉链
 

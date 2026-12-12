@@ -1,4 +1,4 @@
-"""Run either project from the repository root, keeping output in its project."""
+"""Run either project from the archive, keeping output in its project."""
 import os
 from pathlib import Path
 import runpy

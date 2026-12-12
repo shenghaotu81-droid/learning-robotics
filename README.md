@@ -44,25 +44,6 @@
 
 练习可以分多次完成。开始写代码时，我准备构建环境、接口和测试，你负责核心实现和解释。我会审查、给提示、换题验证，并维护进度。课程与实验会随实际进展补充。
 
-## 资料与已有项目
+## 延伸阅读
 
-- [导航实验笔记](docs/ROBOTICS.md) · [YY硕学习计划的取舍与实验设计](docs/PLAN_NOTES.md)
-- [Exchange Sim](projects/exchange-sim/README.md) · 校内赛一分钟视觉自动兑换仿真，适合练习回放、对照评测和故障分析。[验证记录](projects/exchange-sim/docs/VALIDATION.md)
-- [拾页 / Ferry](projects/ferry/README.md) · 网站采集、离线检索与导出工具。[早期选题调研](docs/IDEAS.md)
-
-<details>
-<summary>已有项目的运行入口</summary>
-
-在仓库根目录运行，参数中的相对路径按项目目录解析。依赖和配置见各项目说明。
-
-```bash
-python3 run.py exchange
-python3 run.py exchange --headless --video
-python3 run.py ferry demo
-make test
-make build
-```
-
-`make test` 汇总两个项目的 CPU 测试，`make build` 打包 Ferry。生成物保存在各项目的 `.local/`。
-
-</details>
+[导航实验笔记](docs/ROBOTICS.md) · [YY硕学习计划的取舍与实验设计](docs/PLAN_NOTES.md) · [旧项目与资料归档](archive/README.md)

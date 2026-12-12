@@ -1,5 +1,10 @@
-name: CPU tests
-on: [push, pull_request]
+name: Archived projects CPU tests
+on:
+  workflow_dispatch:
+  push:
+    paths: ['archive/**', '.github/workflows/tests.yml']
+  pull_request:
+    paths: ['archive/**', '.github/workflows/tests.yml']
 permissions:
   contents: read
 jobs:
@@ -7,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: projects/ferry
+        working-directory: archive/projects/ferry
     strategy:
       matrix:
         python: ['3.10', '3.12', '3.13']
@@ -24,7 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: projects/exchange-sim
+        working-directory: archive/projects/exchange-sim
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

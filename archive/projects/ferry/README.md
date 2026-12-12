@@ -9,10 +9,10 @@
 先进入本项目目录：
 
 ```bash
-cd projects/ferry
+cd archive/projects/ferry
 ```
 
-下文命令均在此目录执行；也可在仓库根目录运行 `python3 run.py ferry demo`。
+下文命令均在此目录执行；也可在仓库根目录运行 `python3 archive/run.py ferry demo`。
 
 启动演示：
 
